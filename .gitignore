@@ -1,0 +1,8 @@
+# executable 可执行文件
+studentdb
+
+# object files 目标文件
+*.o
+
+# database file 数据库文件（避免提交到Git）
+data/student.db
